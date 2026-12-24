@@ -2,7 +2,7 @@
 
 This is the production-intended replacement for the old offline showcase. There is no sample-booking form, fictitious fare, or demo APK download in this branch. The actual website is generated from the **same pinned DriveMe source** used to build Android, which avoids duplicated authentication, booking, pricing, chat, tracking and payment code.
 
-Source: https://github.com/Derrick121K/DriveMe/commit/d9876a5b22f5c410252c61f9e759e25757da1794
+Source: https://github.com/Derrick121K/DriveMe/commit/ce7ce39ea117bb112ff0d2b963835e9ddccf2a11
 
 ## Local build (user verification)
 
