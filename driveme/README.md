@@ -2,7 +2,7 @@
 
 This is the production-intended replacement for the old offline showcase. There is no sample-booking form, fictitious fare, or demo APK download in this branch. The actual website is generated from the **same pinned DriveMe source** used to build Android, which avoids duplicated authentication, booking, pricing, chat, tracking and payment code.
 
-Source: https://github.com/Derrick121K/DriveMe/commit/ce7ce39ea117bb112ff0d2b963835e9ddccf2a11
+Source: https://github.com/Derrick121K/DriveMe/commit/b905f5718474f4cdafb08bde5bfc5d1fb890a54c
 
 ## Local build (user verification)
 
@@ -12,6 +12,6 @@ To generate a connected production-intended build later, configure the same **de
 
 ## Hosting
 
-No deployment has been performed. After user verification and explicit approval, a Vercel project may use this branch with Root Directory `driveme`, build command `npm run build` and output directory `dist`. The public site must remain closed until the backend operator approves launch. Do not change the Portfolio main branch or the previous published showcase.
+This branch contains the updated website source pin; do not publish this revision until user verification and explicit approval. A Vercel project may use this branch with Root Directory `driveme`, build command `npm run build` and output directory `dist`. The public site must remain closed until the backend operator approves launch. Do not change the Portfolio main branch or the previous published showcase.
 
 The source commit is pinned in source.json; update it deliberately after reviewing the corresponding DriveMe release changes. Client state is synchronized through the shared backend, not a second database. The signed Android release must use the same project and production release channel.
